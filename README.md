@@ -1,1 +1,1 @@
-# T-cnicas-de-desenvolvimento-de-algoritmos-
+ Tecnicasdedesenvolvimentodealgoritmos
